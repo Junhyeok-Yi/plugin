@@ -1,0 +1,16 @@
+{
+  "name": "A11Y Annotator",
+  "id": "a11y-annotator-mvp",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "editorType": ["figma"],
+  "networkAccess": {
+    "allowedDomains": [
+      "*"
+    ],
+    "reasoning": "Ollama (localhost:11434) 연결을 위해 필요"
+  }
+}
+
+
